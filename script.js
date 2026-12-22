@@ -109,7 +109,7 @@ window.nextUnifiedQuestion = function() {
                 <div class="fs-question-box" style="max-width:520px; align-items:center;">
                     <h2>🎉 انتهى الاختبار!</h2>
                     <div class="score-circle">${unifiedCorrect} / ${total}</div>
-                    <p style="margin-bottom:1.5rem;">بالتوفيق يا Cap.AbdAlslam Mostafa 🥊</p>
+                    <p style="margin-bottom:1.5rem;">بالتوفيق</p>
                     <button class="btn btn-primary btn-lg" onclick="exitUnifiedBank()">العودة للرئيسية</button>
                 </div>
             </div>
